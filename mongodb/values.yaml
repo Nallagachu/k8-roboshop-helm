@@ -1,3 +1,3 @@
 statefulset:
-  imageURL: durgababudocker567/mongodb
+ imageURL: joindevops/mongodb
   imageVersion: v1
